@@ -1,0 +1,32 @@
+{
+  "name": "frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "eslint \"src/**/*.{ts,vue}\" --fix"
+  },
+  "dependencies": {
+    "@generative-ui/shared": "workspace:*",
+    "vue": "^3.5.13",
+    "@ai-sdk/vue": "^1.0.0",
+    "ai": "^4.0.0",
+    "@tanstack/vue-table": "^8.20.5",
+    "vega-embed": "^6.29.0",
+    "vega-lite": "^5.21.0",
+    "vega": "^5.30.0",
+    "markdown-it": "^14.1.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^22.10.2",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.5",
+    "vue-tsc": "^2.1.10"
+  }
+}

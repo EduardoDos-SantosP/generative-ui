@@ -1,0 +1,77 @@
+:root {
+  /* Backgrounds */
+  --bg-canvas: #f7f7f8;        /* canvas (área grande) */
+  --bg-chat:   #ffffff;        /* chat sidebar */
+  --bg-card:   #ffffff;        /* cards do canvas */
+  --bg-elev:   #f0f0f2;        /* elementos elevados (sql block, table header) */
+  --bg-hover:  #ececef;
+
+  /* Borders */
+  --border:        #e5e5e8;
+  --border-strong: #d4d4d8;
+
+  /* Text */
+  --text:        #1a1a1f;
+  --text-muted:  #6b6b78;
+  --text-faint:  #9b9ba8;
+  --text-on-accent: #ffffff;
+
+  /* Accent (indigo) */
+  --accent:      #4f46e5;
+  --accent-hover: #4338ca;
+  --accent-soft: #eef2ff;
+  --accent-text: #3730a3;
+
+  /* Status */
+  --error:       #dc2626;
+  --error-bg:    #fef2f2;
+  --error-border: #fecaca;
+  --warning:     #d97706;
+  --warning-bg:  #fffbeb;
+  --success:     #059669;
+
+  /* Typography */
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg-canvas);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg-canvas);
+  color: var(--text);
+}
+
+#app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+input, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+code {
+  font-family: 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace;
+}
